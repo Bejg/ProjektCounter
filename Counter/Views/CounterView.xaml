@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.Views.CounterView">
+    <VerticalStackLayout 
+        Padding="30" 
+        Spacing="40" 
+        VerticalOptions="Center" 
+        HorizontalOptions="Center">
+        <Label 
+            x:Name="CounterLabel"
+            Text="000"
+            FontSize="128"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            HorizontalTextAlignment="Center" />
+
+        <HorizontalStackLayout 
+            Spacing="30" 
+            HorizontalOptions="Center">
+            <Button 
+                Text="+" 
+                FontSize="48"
+                Clicked="OnAddClicked" />
+            <Button 
+                Text="–" 
+                FontSize="48"
+                Clicked="OnSubtractClicked" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentView>

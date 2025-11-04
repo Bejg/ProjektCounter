@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.Views.AddFormPage"
+             Title="Dodaj Licznik">
+    <VerticalStackLayout Padding="30" Spacing="20">
+
+        <Label Text="Nazwa licznika" FontSize="16" />
+        <Entry x:Name="TitleEntry" Placeholder="Licznik" />
+
+        <Label Text="Wartość początkowa" FontSize="16" />
+        <Entry x:Name="ValueEntry" Placeholder="0" Keyboard="Numeric" />
+
+        <Label Text="Wybierz kolor" FontSize="16" />
+
+        <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+            <Picker x:Name="ColorPicker" SelectedIndexChanged="OnColorPickerChanged">
+                <Picker.Items>
+                    <x:String>Czerwony</x:String>
+                    <x:String>Zielony</x:String>
+                    <x:String>Niebieski</x:String>
+                    <x:String>Zolty</x:String>
+                    <x:String>Fioletowy</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Entry x:Name="HexEntry" Placeholder="#FFFFFF" TextChanged="OnHexEntryChanged" WidthRequest="100" MaxLength="9"/>
+
+            <Border x:Name="ColorPreview" WidthRequest="40" HeightRequest="40" BackgroundColor="Gray" />
+        </HorizontalStackLayout>
+
+        <Button Text="Zapisz" Clicked="OnSaveClicked" />
+    </VerticalStackLayout>
+</ContentPage>

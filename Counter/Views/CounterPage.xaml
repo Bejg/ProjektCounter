@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.Views.CounterPage"
+             xmlns:views="clr-namespace:Counter.Views"
+             Title="{Binding Title}">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Resetuj" Clicked="OnResetClicked" />
+        <ToolbarItem Text="Usuń" Clicked="OnDeleteClicked" />
+    </ContentPage.ToolbarItems>
+    <ContentView x:Name="counterPageContainer"/>
+</ContentPage>
